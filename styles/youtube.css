@@ -1,0 +1,416 @@
+
+.video-preview{
+    align-items:center;
+    font-family: roboto,arial;
+    margin-left: 30px;
+    line-height: 20px;
+}
+
+.video-author{
+    margin-top: 10px;
+    margin-bottom: 0px;
+    color:rgba(121, 120, 120, 0.815);
+    margin-left: 10px;
+    font-size: 13px;
+}
+.video-stats{
+    font-size: 13px;
+    margin-top: 5px;
+    margin-bottom: 0px;
+    color:rgba(121, 120, 120, 0.815);
+    margin-left: 8px;
+}
+
+
+.video-discreption{
+width: 260px;
+margin-top: 10px;
+margin-bottom: 0px;
+margin-left: 10px;
+font-size: 14px;
+font-weight: 500;
+}
+.thumbnail{
+width: 300px;
+margin-bottom: 0px;
+
+}
+
+.profile{
+    display: inline-block;
+    width: 30px;
+    vertical-align: top;
+position: relative;
+ 
+}
+
+.channel-tooltip{
+    position: absolute;
+    bottom:-50px;
+    z-index: 500;
+left: 10px;
+  display: grid;
+  grid-template-columns:70px 1fr ;
+    background-color:rgb(255, 255, 255);
+column-gap: 20px;
+padding-left: 4px;
+padding-right: 4px;
+padding-top: 6px;
+padding-bottom:6px;
+text-align: center;
+opacity: 0;
+transition: opacity 0.2s;
+pointer-events: none;
+white-space: nowrap;
+border-radius: 5px;
+box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.596);
+}
+.channel-name-tooltip{
+    color: black;
+    margin-right: 30px;
+}
+
+.channel-stats-tooltip{
+    color:rgb(156, 156, 156);
+    margin-right: 30px;
+}
+
+.profile-photo-tooltip{
+  border-radius: 666px;
+margin-top: 5px;
+
+
+
+  width: 70px;
+}
+
+
+
+
+
+
+
+
+.profile:hover .channel-tooltip{
+    opacity: 1;
+}
+
+
+
+
+
+
+
+
+
+.info{
+display: inline-block;
+width:300;
+
+margin-left: 0px;
+
+}
+.profile-photo{
+    width: 30px;
+    margin-top: 10px;
+    border-radius:15px;
+    margin-right:0px;
+}
+.thumbnail-container{
+    height: 168px;
+    vertical-align: top;
+    position: relative;
+}
+.discreption-grid{
+    display:grid;
+    grid-template-columns:30px 1fr ;
+}
+.page-grid{
+    display: grid;
+    grid-template-columns:300px 300px 300px 300px;
+    column-gap: 17px;
+    row-gap: 40px;
+    align-items:top;
+   
+
+}
+
+@media (min-width:1200px) {
+.page-grid{
+    grid-template-columns: 300px 300px 300px 300px;
+}
+
+}
+
+@media (max-width: 600px) {
+    .page-grid{
+        grid-template-columns: 300px 300px;
+    }
+    
+    }
+
+
+
+
+
+
+.video-preview{
+    vertical-align: top;  
+    cursor:pointer;
+}
+
+.heading{
+    height: 55px;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    position: fixed;
+    top: 0;
+    right:0;
+    left:0;
+    background-color: white;
+    border-bottom-width:1px ;
+    border-bottom-color:rgb(212, 209, 209) ;
+    border-bottom-style:solid ;
+    z-index: 100;
+}
+.left{
+   
+    margin-right: 150px;
+    width: 200px;
+    height: 40px;
+    margin-left:25px;
+    flex-shrink:0;
+    margin-top: 10px;
+    
+
+}
+.search-bar{
+ height: 35px;
+ flex:1;
+ max-width: 450px;
+ width: 0px;
+ border-radius: 3px;
+ border-color: rgba(168, 167, 167, 0.651);
+ border-style: solid;
+ border-width: 1px;
+ box-shadow: inset 1px 1px 2px rgba(0, 0, 0, 0.164);
+ font-size: 15px;
+ margin-right: -6px;
+ margin-top:7px;
+ max-width:370px;
+
+
+ 
+
+}
+
+
+
+
+
+
+
+.search-bar::placeholder{
+padding-left: 10px;
+font-family: Montserrat,arial;
+font-size: 15px;
+
+}
+
+.middle{
+   
+    margin-right: 90px;
+    width: 0px;
+    flex:1;
+    display: flex;
+}
+.right{
+   margin-right: 20px;
+    width: 200px;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 100px;
+   
+
+}
+.hamburger-menu{
+    width: 25px;
+    cursor:pointer;
+   
+}
+.youtube-logo{
+    width: 100px;
+    margin-left: 15px;
+    cursor:pointer;
+   
+}
+.search-icon{
+    width: 25px;
+   
+    background-color: rgb(241, 239, 239);
+    cursor:pointer;
+    padding: 5px;
+    padding-right: 20px;
+    padding-left: 20px;
+    height: 28.5px;
+    margin-left: -10;
+    margin-top:7px;
+    flex-shrink: 0;
+    border-style: solid;
+    border-width:1px;
+    border-color: rgba(168, 167, 167, 0.651);
+    padding-bottom: 3px;
+    
+    
+}
+.voice-icon{
+    width: 23px;
+    height: 40px;
+    margin-left: 10px;
+    background-color:rgb(245, 245, 245) ;
+    border-radius: 30px;
+    padding-top: 1px;
+    padding-bottom: 1px;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-top: 6px;
+    cursor:pointer;
+}
+.upload{
+width: 25px;
+cursor: pointer;
+}
+.youtube-icons{
+    width: 25px;
+    cursor: pointer;
+}
+.notifications{
+    width: 25px;
+    cursor: pointer;
+    margin-top: 3px;
+}
+
+.page-profile{
+    width: 40px;
+    height: 40px;
+    border-radius: 25px;
+    cursor: pointer;
+
+}
+
+.sidebar{
+position: fixed;
+left: 0;
+top: 50px;
+bottom: 0;
+width: 65px;
+z-index: 200;
+padding-top: 5px;
+padding-bottom:0px;
+background-color: white;
+}
+.sidebar-icon-box{
+    background-color: white;
+    height:74px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor:pointer;
+}
+.sidebar-icon-box:hover{
+    background-color: rgb(240, 240, 240);
+}
+
+.sidebar img{
+width:25px;
+
+margin-bottom: 8px;
+}
+.sidebar div{
+font-size: 10px;
+font-family: roboto,arial;
+font-weight: 350;
+margin-left: 1.5px;
+}
+
+
+
+.video-time{
+   position: absolute; 
+   bottom: 5px;
+   right: -25px;
+   background-color: rgba(0, 0, 0, 0.815);
+   color:white;
+   font-family: roboto,arial;
+   padding-top: 1px;
+   padding-bottom: 1px;
+   padding-right: 5px;
+   padding-left: 5px;
+   font-size: 12px;
+   border-radius: 2px;
+
+}
+
+.notifications-icon-container{
+position: relative;
+}
+.notifications-count{
+    position:absolute;
+    top: 1px;
+    right:-3px;
+    background-color:rgb(218, 2, 2);
+    color:white;   
+    font-size: 12px;
+    padding-left:4px;
+    padding-right:4px;
+    border-radius:30px;
+    font-family: roboto,arial;
+cursor:pointer;
+
+
+
+}
+
+
+
+.icon-container,
+.notifications-icon-container{
+    position: relative;
+    display: flex;
+    flex-direction:column;
+
+    
+    
+}
+
+
+
+
+.tooltip{
+  
+    position: absolute;
+    bottom:-25px;
+   left: -3px;
+  font-family: robto,arial;
+    background-color: rgba(71, 71, 71, 0.616);
+color:white;
+padding-left: 4px;
+padding-right: 4px;
+padding-top: 6px;
+padding-bottom:6px;
+text-align: center;
+opacity: 0;
+transition: opacity 0.2s;
+pointer-events: none;
+white-space: nowrap;
+border-radius: 3px;
+}
+.icon-container:hover .tooltip,
+.notifications-icon-container:hover .tooltip{
+    opacity:1;
+}
+
